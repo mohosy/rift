@@ -1,0 +1,8 @@
+{
+  "service": {
+    "name": "billing",
+    "retry": 2,
+    "features": ["invoices", "emails"]
+  },
+  "enabled": true
+}

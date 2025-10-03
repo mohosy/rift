@@ -1,0 +1,12 @@
+{
+  "name": "rift",
+  "version": "1.0.0",
+  "description": "CLI tool to compare two JSON files and summarize key-level changes",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/index.js sample/before.json sample/after.json"
+  },
+  "license": "MIT"
+}

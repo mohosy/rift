@@ -1,0 +1,10 @@
+{
+  "service": {
+    "name": "billing-v2",
+    "retry": 3,
+    "features": ["invoices", "emails", "reminders"],
+    "region": "us-west"
+  },
+  "enabled": false,
+  "owner": "platform-team"
+}
